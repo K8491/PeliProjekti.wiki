@@ -29,3 +29,5 @@ jos tämä ei toteudu niin ainakin highscore tyyppinen tiedosto osoittamaan ett�
 * Kimpoaminen
 * törmääminen
 * olioiden generoiminen (ei kovakoodattu).
+
+Mahdollisesti mukaan tulee tiedostoista lukemista ja oloopiden välittämistä tietokantaan, riippuen resurssien käytön tehokkuudesta (tai suomeksi jaksaako sitä tehdä (ノ°Д°）ノ︵ ┻━┻)
