@@ -5,6 +5,7 @@ näitä voivat olla esim. Multiplayer ominaisuus, käytettävyys useilla laittei
 
 
  ![](https://github.com/K8491/PeliProjekti/blob/master/peli/peli/kuvia/suunnitelam.png?raw=true)
+Huomioitavaa yhdistävät tekijät olioiden välillä.
 ***
 
  ![](https://github.com/K8491/PeliProjekti/blob/master/peli/peli/kuvia/suunnitelma.png?raw=true)
