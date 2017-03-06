@@ -1,7 +1,7 @@
 ## Se on jotain!!
 suunniteluvaiheessa saattaa olla tullut mukaan ideoita jotaka eivät todellakaan toteudu annetussa 60h ajassa...
 näitä voivat olla esim. Multiplayer ominaisuus, käytettävyys useilla laitteilla tai paint ART... krafiikka.
-(Mutta koska kysessä on oma projekti silti koko projektin skaala saataa räjähtää käsiin noin kolmen sekunnin suunnittelun jälkeen.) En kerinnyt editoimaan tai oikeastaan puhtaaksi kirjoittamaan suunnitelmaa / selkeyttämään kuvia.
+(Mutta koska kysessä on oma projekti silti koko projektin skaala saataa räjähtää käsiin noin kolmen sekunnin suunnittelun jälkeen.)
 
 
  ![](https://github.com/K8491/PeliProjekti/blob/master/peli/peli/kuvia/suunnitelam.png?raw=true)
