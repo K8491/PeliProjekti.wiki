@@ -9,5 +9,7 @@ Huomioitavaa yhdistävät tekijät olioiden välillä.
 ***
 
  ![](https://github.com/K8491/PeliProjekti/blob/master/peli/peli/kuvia/suunnitelma.png?raw=true)
-
+Pelin perus mekaniikka ja ylimääräisiä ideoita.
+ 
+ 
 Suunnitelma elää ja kasvaa, kunnes se sitten on pakko jaksaa ampua alas pilvistä ja lopputulos on ankea harmaa laatikkoa joka tökkää toista laatikkoa "kepillä".
